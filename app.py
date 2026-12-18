@@ -18,6 +18,7 @@ if sys.platform == "win32":
     except Exception:
         pass
 
+APP_VERSION = "1.0.0"
 FILE_ATTRIBUTE_OFFLINE = 0x1000
 FILE_ATTRIBUTE_RECALL_ON_DATA_ACCESS = 0x00400000
 PARTIAL_HASH_BYTES = 65536
@@ -95,7 +96,7 @@ def is_cloud_placeholder(path: str) -> bool:
 class DuplicateFinderApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("TwinClean — Detektor File Duplikat")
+        self.root.title(f"TwinClean v{APP_VERSION} — Detektor File Duplikat")
         self.root.geometry("1220x760")
         self.root.minsize(960, 600)
         self.root.configure(bg=BG_APP)
@@ -306,7 +307,7 @@ class DuplicateFinderApp:
 
         title_box = ttk.Frame(header, style="App.TFrame")
         title_box.pack(side=tk.LEFT)
-        ttk.Label(title_box, text="TwinClean", style="Title.TLabel").pack(anchor="w")
+        ttk.Label(title_box, text=f"TwinClean v{APP_VERSION}", style="Title.TLabel").pack(anchor="w")
         ttk.Label(title_box, text="Detektor & Pembersih File Duplikat", style="Subtitle.TLabel").pack(anchor="w")
 
         ttk.Label(header, textvariable=self.selection_summary, style="Badge.TLabel").pack(side=tk.RIGHT, anchor="center")

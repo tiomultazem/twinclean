@@ -34,7 +34,7 @@ TwinClean membandingkan hash dari setiap file:
 
 ### Cara 1 (Paling mudah – tanpa instal Python)
 
-1. Buka file **TwinClean.exe**
+1. Unduh **TwinClean.exe** melalui [halaman Releases](https://github.com/tiomultazem/twinclean/releases/latest) lalu jalankan
 2. Klik tombol **Browse** untuk memilih folder
 3. Klik **Scan**
 4. Pilih file duplikat yang ingin dihapus
