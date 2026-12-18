@@ -64,3 +64,9 @@ python app.py
 
 Hak Cipta © 2025 Gilang Wahyu Prasetyo
 Digunakan untuk keperluan pribadi dan edukasi.
+
+---
+
+## 🎨 Atribusi
+
+<a href="https://www.flaticon.com/free-icons/copy" title="copy icons">Copy icons created by Rizki Ahmad Fauzi - Flaticon</a>
